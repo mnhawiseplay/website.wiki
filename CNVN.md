@@ -1,1 +1,3 @@
 [Live 1](https://livecdn.fptplay.net/hda3/cartoonnetworkhd_hls.smil/chunklist_b2500000.m3u8)
+
+[Replay](https://github.com/mnhawiseplay/website/wiki/CNVN-replay)
