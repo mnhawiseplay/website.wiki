@@ -1,1 +1,1 @@
-[Vietnam](https://github.com/mnhawiseplay/website/wiki/CNVN)
+[Vietnam (GMT+7)](https://github.com/mnhawiseplay/website/wiki/CNVN)
